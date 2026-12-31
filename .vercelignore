@@ -1,0 +1,10 @@
+/node_modules
+/.next
+/.env
+/.env*.local
+/index.html
+/tutorials.html
+/tsconfig.tsbuildinfo
+/supabase
+/scripts
+/README.md

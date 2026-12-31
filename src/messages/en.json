@@ -1,0 +1,29 @@
+{
+  "brand": {
+    "name": "ViVCASA",
+    "tagline": "Find your next home anywhere — rent or buy with transparent pricing."
+  },
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "listProperty": "List Property",
+    "settings": "Settings",
+    "login": "Sign in",
+    "signOut": "Sign out"
+  },
+  "home": {
+    "eyebrow": "Global residential marketplace",
+    "title": "Homes for rent and sale, built for every city.",
+    "subtitle": "Search verified residential listings across regions with multi-currency pricing, unit conversion, and direct owner inquiries.",
+    "searchPlaceholder": "Search city, neighborhood, or postcode",
+    "searchCta": "Search homes",
+    "rent": "Rent",
+    "sale": "Buy"
+  },
+  "auth": {
+    "signInTitle": "Welcome to ViVCASA",
+    "signInSubtitle": "Use one account to save homes, schedule tours, and list properties.",
+    "googleCta": "Continue with Google",
+    "magicLinkCta": "Send magic link"
+  }
+}
