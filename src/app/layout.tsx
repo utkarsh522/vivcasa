@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   },
   description:
     "Discover verified residential properties for rent and sale across regions with multi-currency pricing, unit conversion, and direct owner inquiries.",
+  verification: {
+    google: "YHKnnZLVgV0C7yn811hGFdDBIT3oqMis0UbuILhGzE4"
+  },
 };
 
 export default function RootLayout({
